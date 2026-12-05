@@ -4,6 +4,9 @@ import ConditionShow from '@/components/Conditionshow.vue'
 import DashboardView from '@/views/Dashboard.vue'
 import ProfileTab from '@/views/Dashboardprofile.vue'
 import SettingsTab from '@/views/Dashboardsettings.vue'
+import ConditionShow from '@/views/Conditionshow.vue'
+import Contactview from "@/views/contact.vue"
+import HomePageview from "@/views/HomePage.vue"
 const routes = [
   
   {
@@ -33,7 +36,7 @@ const routes = [
          component: SettingsTab 
       }
     ]
-  }
+  },
   // {
   //   path: '/dashboard',
   //   name: 'DashboardView',
@@ -51,6 +54,19 @@ const routes = [
   //     }
   //   ]
   // }
+{
+ path:'/contact',
+    name: 'Contactview',
+    component: Contactview
+},
+{
+path:"/homepage",
+name:"HomePage",
+component: HomePageview
+}
+
+
+
 ]
 
 const router = createRouter({
